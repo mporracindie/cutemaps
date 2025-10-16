@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+prettymaps
+matplotlib
+osmnx
+geopandas
+Pillow
+python-multipart
+pydantic
+
